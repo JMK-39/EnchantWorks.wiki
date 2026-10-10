@@ -68,3 +68,5 @@ The main file is `config/kineticcore/anvilenchantments.toml`. Its generated comm
 - Sixth Sense display preferences remain locally editable when connected to a server.
 
 On NeoForge, use `c:ores` and `c:raw_materials` for the default smelting multipliers; the Forge defaults use `forge:ores` and `forge:raw_materials`. The anvil retains Minecraft's own background and inventory slots.
+
+Visual rule editors place Cancel at the upper left. Apply returns the changes to the configuration draft; Cancel returns without applying them.

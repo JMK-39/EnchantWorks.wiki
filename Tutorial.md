@@ -12,7 +12,7 @@ Enchant Works combines configurable anvil rules with five custom enchantments an
 | 1.21.1 | NeoForge 21.1+ | 21 |
 | 26.1.2 | NeoForge 26.1.2+ | 25 |
 
-Requires **KineticCore 26.10.10.1+** built for the same Minecraft version and loader. Install Enchant Works and KineticCore on both client and server. Since 1.21 the five enchantments are data-driven, so datapacks can adjust them like vanilla enchantments.
+Requires **KineticCore 26.11.24+** built for the same Minecraft version and loader. Install Enchant Works and KineticCore on both client and server. Since 1.21 the five enchantments are data-driven, so datapacks can adjust them like vanilla enchantments.
 
 ### Anvil and experience rules
 
@@ -58,7 +58,9 @@ Omni Tool can appear in the third enchanting-table offer when its displayed leve
 4. Use the separate client-side Sixth Sense page for outline colors and scanning preferences.
 5. Try an anvil combination or enchanted tool against the intended items before distributing the pack configuration.
 
-The main file is `config/kineticcore/anvilenchantments.toml`. Its generated comments document individual fields and rule syntax.
+The main file is `config/kineticcore/enchantworks/anvilenchantments.toml`. Its generated comments document individual fields and rule syntax.
+
+The legacy `config/kineticcore/anvilenchantments.toml` migrates automatically before loading. An existing file in the new directory is kept and takes precedence; a conflicting legacy file is preserved. Migration keeps the TOML settings and rule values intact.
 
 ### Saving and multiplayer behavior
 

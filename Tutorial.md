@@ -4,6 +4,16 @@
 
 Enchant Works combines configurable anvil rules with five custom enchantments and extensions to selected vanilla enchantments. It is intended for modpacks that need control over repair costs, enchantment combinations, and equipment progression.
 
+### Adjust the Sixth Sense detection radius
+
+Search the client settings for the detection radius. Change 32 to 48 and save. The running client now uses 48 blocks for the Sixth Sense scan radius.
+
+![Searching the Sixth Sense settings, changing the radius from 32 blocks to 48 and saving it](https://raw.githubusercontent.com/wiki/JMK-39/EnchantWorks/media/tutorials-20261126/en.gif)
+
+#### Narrated walkthrough
+
+https://github.com/user-attachments/assets/03fb616a-304a-4ce3-badc-5157cf27ae7f
+
 ### Requirements
 
 | Minecraft | Loader | Java |
